@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/EASYSLIP-CO-LTD/sdk-python/compare/v1.0.1...v1.1.0) (2026-12-01)
+
+
+### Features
+
+* read TrueMoney Wallet results without names and verify by QR payload ([#6](https://github.com/EASYSLIP-CO-LTD/sdk-python/issues/6)) ([fd62bab](https://github.com/EASYSLIP-CO-LTD/sdk-python/commit/fd62bab8576db6e8bcbfbe60298c623c55e5174c))
+
 ## [1.0.1](https://github.com/EASYSLIP-CO-LTD/sdk-python/compare/v1.0.0...v1.0.1) (2026-11-05)
 
 
